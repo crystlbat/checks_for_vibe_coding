@@ -1,0 +1,14 @@
+Design Principles for Fleet Management UI (based on provided screenshot):
+
+1. Dark Mode First: Use a dark background (#0a1626, #14213d) for both sidebar and main content, with high-contrast white or light text.
+2. Sidebar Navigation: Fixed-width sidebar with logo, clear navigation links, and a user profile at the bottom. Active/selected nav item is visually highlighted.
+3. Consistent Spacing: Use padding and margin for clear separation between elements. Cards and controls have rounded corners and internal padding.
+4. Card-Based Stats: Key metrics are presented in visually distinct cards with subtle backgrounds and color-coded highlights for positive changes.
+5. Table Layout: Data is displayed in a bordered, rounded table with a sticky header, clear column separation, and alternating row backgrounds for readability.
+6. Prominent Actions: Primary actions (e.g., Add Records, Export) use accent colors (teal, green) and are placed for easy access.
+7. Responsive Controls: Top controls (filters, buttons) are grouped and spaced for clarity, with search input aligned to the right.
+8. Typography: Use bold, large headings for section titles, medium font for nav and controls, and smaller, lighter text for secondary info.
+9. Visual Hierarchy: Use color, size, and weight to guide the user's attention from navigation to stats to data.
+10. Accessibility: Sufficient color contrast, large clickable areas, and clear focus states for interactive elements.
+
+These principles ensure a modern, user-friendly, and visually appealing dashboard experience.

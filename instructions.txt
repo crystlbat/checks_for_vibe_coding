@@ -1,0 +1,10 @@
+Instructions for UI Changes and Workflow:
+
+1. Before making any UI changes, always provide an ASCII drawing/mockup of the intended layout. This should include the sidebar, main content, and any new or modified elements.
+2. Wait for my approval or feedback on the ASCII mockup before proceeding to implement the changes in code.
+3. The ASCII drawing should be as close as possible to the final layout, showing all relevant sections, controls, and enhancements.
+4. Only after I vet and approve the ASCII, proceed to update the UI code.
+5. If I request further changes, repeat the process: update the ASCII, get approval, then implement.
+6. This workflow ensures clarity, reduces rework, and keeps the design process collaborative and visual.
+
+Summary: ASCII first, approval, then code.

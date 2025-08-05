@@ -1,0 +1,26 @@
+Country,VIN-Chassis Number,License Plate No.,Car Manufacture,Vehicle Manufacture,Vehicle Model,User Name,User Role,User Organization
+Germany,JASDFB254034R,XPK 3187,Geely,Renault,Clio V,Sarah,Auditor,TransFleet EU
+Greece,JASDFB254034R,XPK 7185,Volkswagen Group,Volkswagen,Panda Hybrid,Sarah,Logistics,DriveSecure
+France,JASDFB254034R,XPK 3300,Geely,Volvo,XC60 PHEV T6 2.0,Maria,Logistics,DriveSecure
+Germany,JASDFB254034R,XPK 4650,Renault,Volvo,XC60 PHEV T6 2.0,Sophie,Logistics,Hudson Logistics
+Spain,JASDFB254034R,XPK 9101,Geely,Fiat,Panda Hybrid,Luca,Auditor,TransFleet EU
+Germany,JASDFB254034R,XPK 7463,Renault,Toyota,XC60 PHEV T6 2.0,Maria,Fleet Manager,EuroFleet Ops
+Germany,JASDFB254034R,XPK 3375,Geely,Toyota,Clio V,Maria,Logistics,TransFleet EU
+Germany,JASDFB254034R,XPK 5222,Toyota Group,Volvo,XC60 PHEV T6 2.0,John,Logistics,Hudson Logistics
+Italy,JASDFB254034R,XPK 3766,Fiat,Volvo,YARIS CROSS,Sophie,Technician,EuroFleet Ops
+France,JASDFB254034R,XPK 7423,Geely,Renault,XC60 PHEV T6 2.0,Maria,Technician,DriveSecure
+Greece,JASDFB254034R,XPK 5324,Volkswagen Group,Volvo,Panda Hybrid,Maria,Fleet Manager,AutoMobility Inc.
+Greece,JASDFB254034R,XPK 9263,Volkswagen Group,Volvo,XC60 PHEV T6 2.0,Sarah,Fleet Manager,EuroFleet Ops
+Italy,JASDFB254034R,XPK 9429,Volkswagen Group,Toyota,Clio V,Maria,Admin,EuroFleet Ops
+France,JASDFB254034R,XPK 2250,Geely,Volvo,YARIS CROSS,Luca,Auditor,DriveSecure
+Germany,JASDFB254034R,XPK 7210,Geely,Volkswagen,Golf 8,Luca,Fleet Manager,EuroFleet Ops
+Germany,JASDFB254034R,XPK 6386,Volkswagen Group,Volkswagen,YARIS CROSS,Maria,Auditor,DriveSecure
+Spain,JASDFB254034R,XPK 2129,Fiat,Renault,Golf 8,Luca,Logistics,AutoMobility Inc.
+Italy,JASDFB254034R,XPK 9677,Renault,Renault,Panda Hybrid,Sarah,Auditor,DriveSecure
+France,JASDFB254034R,XPK 9459,Fiat,Fiat,Panda Hybrid,John,Logistics,TransFleet EU
+Germany,JASDFB254034R,XPK 3645,Toyota Group,Toyota,Golf 8,Maria,Admin,Hudson Logistics
+Italy,JASDFB254034R,XPK 1830,Toyota Group,Volkswagen,YARIS CROSS,Luca,Technician,Hudson Logistics
+Greece,JASDFB254034R,XPK 4512,Toyota Group,Renault,YARIS CROSS,Sarah,Technician,TransFleet EU
+Germany,JASDFB254034R,XPK 6242,Geely,Toyota,Panda Hybrid,Maria,Auditor,DriveSecure
+Germany,JASDFB254034R,XPK 3031,Fiat,Fiat,Panda Hybrid,Sarah,Auditor,AutoMobility Inc.
+Italy,JASDFB254034R,XPK 8215,Renault,Toyota,XC60 PHEV T6 2.0,Sophie,Auditor,DriveSecure
